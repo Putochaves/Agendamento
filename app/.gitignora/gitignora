@@ -1,0 +1,10 @@
+# dependências
+node_modules
+
+# build do Next.js
+.next
+
+# variáveis de ambiente (SEGREDOS)
+.env
+.env.local
+.env.*.local
